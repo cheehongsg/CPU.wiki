@@ -11,7 +11,7 @@ Welcome to the CPU wiki!
 5. clustering of PETs into interactions
 6. determining the statistical significance of interactions via [ChiaSigScaled](https://github.com/cheehongsg/ChiaSigScaled)
 
-If you will like to get a more detail overview (1-5), you may view my presentation "[ChIA-PET Utilities -- from Reads to Interactions](https://cheehongsg.github.io/web/CPW2017/CPU.html)" delivered at the ChIA-PET Workshop 2017.
+If you will like to get a more detail overview (1-5), check out my presentation "[ChIA-PET Utilities -- from Reads to Interactions](https://cheehongsg.github.io/web/CPW2017/CPU.html)" delivered at the ChIA-PET Workshop 2017.
 
 ## Download
 
