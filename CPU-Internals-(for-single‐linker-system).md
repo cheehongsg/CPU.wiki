@@ -1,5 +1,3 @@
-# CPU Internals (for single-linker system)
-
 GitHub Repository: [https://github.com/cheehongsg/CPU/](https://github.com/cheehongsg/CPU/) 
 
 ## Read Id convention
